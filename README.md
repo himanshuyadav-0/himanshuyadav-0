@@ -35,5 +35,7 @@ Seeking a Data Analyst Job where I can apply SQL, Python, Excel, and Power BI sk
 🤝 Connect With Me
 
 LinkedIn: [(https://www.linkedin.com/in/himanshu-yadav-a254v8b/)]
+
 Email: himanshuyadav.data@gmail.com
+
 GitHub: https://github.com/himanshuyadav-0
