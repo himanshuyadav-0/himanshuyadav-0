@@ -6,8 +6,11 @@ I'm interested in data analytics, data visualization, and transforming raw data 
 
 🛠️ Technical Skills
 Data Analysis: SQL, Python, Pandas, NumPy, Excel, Statistics
+
 Data Visualization: Power BI, Data Visualization, Dashboard Development
+
 Tools & Platforms: Git, GitHub, VS Code, Jupyter Notebook
+
 Soft Skills: English Communication, Teamwork, Problem-Solving
 
 🚀 Featured Projects
